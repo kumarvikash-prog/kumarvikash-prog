@@ -11,8 +11,6 @@
 <a href="https://twitter.com/vikash_prog"><img src="https://img.shields.io/badge/X-@vikash__prog-000000?style=for-the-badge&logo=x" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=kumarvikash-prog&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-
 </div>
 
 ---
